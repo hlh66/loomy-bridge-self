@@ -1,0 +1,9 @@
+{
+  "default_model": "deepseek-v4-flash-1017",
+  "default_max_tokens": 2048,
+  "default_effort": "",
+  "base_url": "",
+  "session_root": "",
+  "session_file": "",
+  "system_prompt": ""
+}
